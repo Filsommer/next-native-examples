@@ -2,6 +2,7 @@
 
 import { memo, useRef, useState } from "react";
 import Link from "next/link";
+import { isNative } from "@next-native/core/platform";
 import { BadgeCheck, Bookmark, ChevronDown, Heart, MessageCircle, Plus, Repeat2, Search } from "lucide-react";
 import { authors, photos, samples, topics, type Author, type Post, type Topic } from "./posts";
 import { DesktopRails, QuickPost } from "./desktop";
@@ -127,7 +128,7 @@ function Home({ posts, compose, postRequest }: FeedProps & { postRequest: number
     const element = pager.current;
     if (!element) return;
     if (index === active) panes.current[index]?.scrollTo({ top: 0, behavior: "smooth" });
-    element.scrollTo({ left: index * element.clientWidth, behavior: "smooth" });
+    element.scrollTo({ left: index * element.clientWidth, behavior: isNative ? "smooth" : "instant" });
   }
   function inTopic(post: Post, topic: Topic) {
     if (topic === "For you") return true;
@@ -137,12 +138,12 @@ function Home({ posts, compose, postRequest }: FeedProps & { postRequest: number
   return <>
     <header className="mast">
       <Link href="/profile" aria-label="Your profile"><Avatar author="you" size={36} /></Link>
-      <svg width="29" height="29" viewBox="0 0 24 24" fill="currentColor" aria-label="Timeline">
+      <svg width="29" height="29" viewBox="0 0 24 24" fill="currentColor" aria-label="X-Clone">
         <path d="M2 2h6.4l5.2 7.1L19.7 2H22l-7.3 8.5L22.5 22h-6.4l-5.8-8L3.4 22H1l8.2-9.5L2 2ZM5 3.6l12 16.8h2.5L7.5 3.6H5Z" fillRule="evenodd" />
       </svg>
       <Link href="/search" aria-label="Find posts"><Search size={22} /></Link>
     </header>
-    <div className="topics" role="tablist" aria-label="Timelines">
+    <div className="topics" role="tablist" aria-label="Feeds">
       {topics.map((topic, index) =>
         <button key={topic} role="tab" aria-selected={active === index} aria-controls={"panel-" + index}
           onClick={() => select(index)}>{topic}{!index && <ChevronDown size={16} />}</button>

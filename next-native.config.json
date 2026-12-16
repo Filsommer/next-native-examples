@@ -1,5 +1,5 @@
 {
-  "name": "Timeline",
+  "name": "X-Clone",
   "ios": { "bundleId": "dev.nextnative.timeline" },
   "android": { "applicationId": "dev.nextnative.timeline" },
   "bake": "all"

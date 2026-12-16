@@ -4,7 +4,7 @@ import { House, Search, Bookmark, Bell, UserRound } from "lucide-react";
 import "./style.css";
 
 export const metadata: Metadata = {
-  title: "Timeline",
+  title: "X-Clone",
   description: "An offline social feed built with Next Native."
 };
 export const viewport: Viewport = {

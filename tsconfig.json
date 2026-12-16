@@ -27,7 +27,10 @@
         "./*"
       ],
       "@next-native/core/tab-bar": [
-        "../web/tab-bar.ts"
+        "./web/tab-bar.ts"
+      ],
+      "@next-native/core/platform": [
+        "./web/platform.ts"
       ]
     }
   },

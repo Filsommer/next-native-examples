@@ -170,7 +170,7 @@ export function DesktopRails({ compose }: { compose: () => void }) {
 
   return <>
     <aside className="desk-left" aria-label="Account navigation">
-      <Link href="/" className="desk-logo" aria-label="Timeline home">
+      <Link href="/" className="desk-logo" aria-label="X-Clone home">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
           <path fillRule="evenodd" d="M1 1h6.9l5.5 7.5L20 1h2.4l-7.9 9L23 23h-6.9l-6-8.4L2.8 23H.4L9 13 1 1Zm3.3 1.8 12.8 18.4h2.6L6.9 2.8Z" />
         </svg>
