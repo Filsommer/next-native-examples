@@ -1,4 +1,4 @@
-# Timeline desktop profile photos
+# X-Clone desktop profile photos
 
 - [face-0.jpg](https://images.unsplash.com/photo-1500648767791-00dcc994a43e)
 - [face-1.jpg](https://images.unsplash.com/photo-1534528741775-53994a69daeb)

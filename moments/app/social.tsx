@@ -127,7 +127,7 @@ function Suggestions() {
         </div>
       ))}
       <p className="credits">
-        Moments · Local demo
+        Instagram-Clone · Local demo
         <br />
         Built with Next Native
       </p>
@@ -462,7 +462,7 @@ function Card({ post, clip = false, playing = false }: { post: Post; clip?: bool
             </div>
           ) : panel === "About this post" ? (
             <p className="note">
-              {post.place} · {post.time} · Moments demo
+              {post.place} · {post.time} · Instagram-Clone demo
               {post.video && (
                 <>
                   <br />

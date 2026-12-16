@@ -742,8 +742,9 @@ small {
   .wordmark {
     display: block;
     font:
-      40px GrandHotel,
+      28px GrandHotel,
       cursive;
+    white-space: nowrap;
     padding: 2px 13px 23px;
   }
   .tab {

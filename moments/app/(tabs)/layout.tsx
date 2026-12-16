@@ -16,8 +16,8 @@ export default function TabsLayout({ children }: { children: React.ReactNode }) 
     <>
       <div className="stage">{children}</div>
       <TabBar.Root className="dock" navigationStyle="app">
-        <Link href="/" aria-label="Moments home" className="wordmark">
-          Moments
+        <Link href="/" aria-label="Instagram-Clone home" className="wordmark">
+          Instagram-Clone
         </Link>
         {tabs.map(([href, title, Icon]) => (
           <TabBar.Tab

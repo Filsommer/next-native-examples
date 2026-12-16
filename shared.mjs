@@ -9,9 +9,9 @@ function lines(dir) {
       .split(/\r?\n/).filter(line => line.trim()).length, 0);
 }
 
-const web = lines("web");
-for (const name of ["timeline", "moments"]) {
+for (const [name, title] of [["timeline", "X-Clone"], ["moments", "Instagram-Clone"]]) {
+  const web = lines(name + "/web");
   const app = lines(name + "/app");
   const total = app + web;
-  console.log(name, app, "of", total, "nonblank lines in shared app files", (100 * app / total).toFixed(1) + "%");
+  console.log(title, app, "of", total, "nonblank lines in shared app files", (100 * app / total).toFixed(1) + "%");
 }
