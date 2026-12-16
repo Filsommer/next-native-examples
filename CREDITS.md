@@ -1,4 +1,4 @@
-# Moments media
+# Instagram-Clone media
 
 The names, captions and conversations are fictional. The people in the stock photos are models for sample profiles.
 

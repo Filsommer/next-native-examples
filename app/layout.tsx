@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./style.css";
 
 export const metadata: Metadata = {
-  title: "Moments",
+  title: "Instagram-Clone",
   description: "An offline photo journal built with Next Native.",
 };
 export const viewport: Viewport = {
